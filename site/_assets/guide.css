@@ -73,7 +73,7 @@
 .g-root main .yfm {
   font-family: "Inter Variable", sans-serif;
   line-height: 1.58;
-  font-size: 16px;
+  font-size: calc(var(--g-text-body-2-font-size) + 1px);
   overflow-wrap: anywhere;
 }
 .g-root .dc-doc-page__title {
@@ -82,7 +82,7 @@
   letter-spacing: -0.025em;
 }
 .g-root main .yfm h2 {
-  font-size: 22px;
+  font-size: calc(var(--g-text-header-2-font-size) - 2px);
   font-weight: 640;
   letter-spacing: -0.02em;
 }
@@ -93,7 +93,17 @@
 .g-root
   main
   .yfm
-  img:is([src*="alert-list"], [src*="alert-search"], [src*="team-assignment"]) {
+  img:is(
+    [src*="alert-list"],
+    [src*="alert-search"],
+    [src*="team-assignment"],
+    [src*="catalog-"],
+    [src*="source-"],
+    [src*="poll-"],
+    [src*="mute-"],
+    [src*="inhibition-"],
+    [src*="team-steps"]
+  ) {
   width: min(100%, 590px);
 }
 .g-root main .yfm img:is([src*="alert-history"], [src*="alert-invite"]) {
@@ -120,6 +130,9 @@
     [src*="shifts-repeat"]
   ) {
   width: min(100%, 560px);
+}
+.g-root main .yfm img[src*="enrichment-rule"] {
+  width: min(100%, 495px);
 }
 .g-root main .yfm img[src*="alert-participants"] {
   width: min(100%, 335px);
@@ -162,7 +175,7 @@
 }
 @media (max-width: 600px) {
   .g-root main .yfm :is(td, th) {
-    font-size: 15px;
+    font-size: var(--g-text-body-2-font-size);
     line-height: 1.45;
     padding: 8px;
   }

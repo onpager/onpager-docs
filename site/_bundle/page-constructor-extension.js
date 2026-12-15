@@ -141,4 +141,3 @@ github-buttons/dist/buttons.esm.js:
    * @license BSD-2-Clause
    *)
 */
-//# sourceMappingURL=index.js.map
