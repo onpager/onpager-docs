@@ -96,6 +96,28 @@
 .g-root main .yfm img:is([src*="alert-history"], [src*="alert-invite"]) {
   width: min(100%, 570px);
 }
+.g-root
+  main
+  .yfm
+  img:is(
+    [src*="shifts-my"],
+    [src*="shifts-period"],
+    [src*="shifts-layers"],
+    [src*="shifts-range"],
+    [src*="shifts-history"]
+  ) {
+  width: 100%;
+}
+.g-root
+  main
+  .yfm
+  img:is(
+    [src*="shifts-override"],
+    [src*="shifts-rotation"],
+    [src*="shifts-repeat"]
+  ) {
+  width: min(100%, 560px);
+}
 .g-root main .yfm img[src*="alert-participants"] {
   width: min(100%, 335px);
 }
@@ -132,10 +154,10 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+.g-root main .yfm :is(td, th):first-child:nth-last-child(2) {
+  min-width: 8.6em;
+}
 @media (max-width: 600px) {
-  .g-root main .yfm :is(td, th):first-child:nth-last-child(2) {
-    min-width: 8.6em;
-  }
   .g-root main .yfm :is(td, th) {
     font-size: 15px;
     line-height: 1.45;

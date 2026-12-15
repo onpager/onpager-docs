@@ -1,0 +1,1 @@
+window.__DATA__.search.resources = {"index":"_search/en/c7b192d7fdb0-index.js","registry":"_search/en/81092a2135a2-registry.js"};
