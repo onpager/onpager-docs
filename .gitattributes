@@ -1,0 +1,6 @@
+# Deploy the generated archive byte for byte. Source review happens in OnPager.
+site/** -text linguist-generated=true
+# Compiled HTML and bundled scripts contain minified code and literal whitespace.
+site/**/*.html -diff
+site/**/*.js -diff
+site/**/*.pdf binary
