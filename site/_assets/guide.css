@@ -96,12 +96,19 @@
   img:is(
     [src*="alert-list"],
     [src*="alert-search"],
+    [src*="support-ready"],
+    [src*="support-history"],
     [src*="team-assignment"],
     [src*="catalog-"],
     [src*="source-"],
     [src*="poll-"],
     [src*="mute-"],
     [src*="inhibition-"],
+    [src*="channel-catalog"],
+    [src*="channel-priority"],
+    [src*="workflow-"],
+    [src*="access-"],
+    [src*="admin-"],
     [src*="team-steps"]
   ) {
   width: min(100%, 590px);
@@ -141,10 +148,22 @@
   width: min(100%, 325px);
 }
 .g-root main .yfm img[src*="alert-status-actions"],
-.g-root main .yfm img[src*="flow-"] {
+.g-root main .yfm img[src*="images/flow-"] {
   display: block;
   margin: 18px auto;
   width: min(100%, 278px);
+}
+.g-root
+  main
+  .yfm
+  img:is(
+    [src*="flow-delivery-check"],
+    [src*="flow-channel"],
+    [src*="flow-workflow"],
+    [src*="flow-access"],
+    [src*="flow-defaults"]
+  ) {
+  width: min(100%, 365px);
 }
 .g-root main .yfm td,
 .g-root main .yfm th {
