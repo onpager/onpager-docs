@@ -120,6 +120,7 @@
   main
   .yfm
   img:is(
+    [src*="alert-correlation"],
     [src*="shifts-my"],
     [src*="shifts-period"],
     [src*="shifts-layers"],
